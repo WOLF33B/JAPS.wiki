@@ -11,6 +11,6 @@ A:please open cmd at program location then run the program from cmd and check if
 Q:after i start. localhost show blank page.
 A:check console to see if your "Microsoft Visual C++ Redistribution" is on newer version.
 
-## page loaded but with error
+### page loaded but with error
 Q:the page load but it said error 404/403 or generic error.
 A:check if you load the proper project folder. if so make sure by default, do not add .php at the end of it. example localhost/index.php or 127.0.0.1/index.php, instead only write 127.0.0.1 or localhost, unless you have other file than index example 127.0.0.1/mypage.php
